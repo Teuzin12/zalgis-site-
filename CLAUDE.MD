@@ -44,7 +44,25 @@ Antes de executar uma alteração:
 
 Se houver dúvida sobre uma mudança que possa modificar significativamente o projeto, pergunte antes de executá-la.
 
-## 6. Regra principal
+## 6. Publicação automática no GitHub
+Repositório oficial: https://github.com/Teuzin12/zalgis-site- (remoto `origin`, branch `main`).
+
+Autorização permanente do dono do projeto: toda alteração concluída e verificada deve ser enviada ao GitHub automaticamente, sem pedir confirmação.
+
+Depois de cada alteração:
+1. Confira com `git status` e `git diff` que só os arquivos da tarefa mudaram.
+2. Adicione apenas esses arquivos (nunca use `git add -A` às cegas). Não envie arquivos de segredo (.env, credenciais, `.claude/settings.local.json`).
+3. Faça o commit em português, com uma mensagem curta e clara do que mudou.
+4. Envie com `git push origin main`.
+5. Informe ao usuário o commit enviado.
+
+Não envie ao GitHub:
+- Alterações que falharam na verificação ou deixaram algo quebrado.
+- Trabalho pela metade (envie só quando a tarefa estiver concluída).
+
+Nunca use `git push --force`, não reescreva o histórico e não apague branches. Se o push for recusado (conflito ou falta de login), pare e avise o usuário em vez de forçar.
+
+## 7. Regra principal
 A prioridade é evoluir o Zalgi's sem perder sua identidade.
 
 Não transforme o projeto em outro site. Preserve o que já funciona e melhore somente o que realmente precisa ser melhorado.
