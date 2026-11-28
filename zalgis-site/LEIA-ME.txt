@@ -1,0 +1,30 @@
+ZALGI’S — PACOTE DO SITE (VERSÃO DE TESTE)
+
+O QUE TEM AQUI
+- index.html: o site inteiro
+- 404.html: página de erro personalizada (as hospedagens mais usadas a exibem sozinhas)
+- robots.txt: libera os robôs de busca. A indexação está bloqueada por uma linha dentro do index.html (veja abaixo)
+- og-image.jpg: imagem que aparece quando o link é compartilhado
+- images/ e media/: imagens, vídeos, músicas e anúncios (mantenha tudo junto)
+
+COMO COLOCAR NO AR
+1. Escolha uma hospedagem para sites simples (Netlify, Cloudflare Pages, GitHub Pages ou a do seu domínio). Várias têm plano gratuito; confira as condições atuais.
+2. Envie a pasta inteira.
+3. Registre o domínio (para .com.br, o Registro.br) e ligue-o à hospedagem.
+
+LINKS DIRETOS (para a bio do Instagram, anúncios etc.)
+- seusite/#turminha abre a versão Turminha
+- seusite/#geracao-z abre a versão Geração Z
+Esses links abrem a versão sem tocar música sozinha, como exigem os navegadores.
+
+ANTES DE DIVULGAR
+1. No index.html, apague a linha <meta name="robots" content="noindex">. Hoje ela impede o Google de listar o site.
+2. No index.html, troque og-image.jpg por o endereço completo da imagem, por exemplo https://seudominio.com.br/og-image.jpg. Sem isso, algumas redes não mostram a prévia.
+3. Quando houver domínio, crie um sitemap.xml e acrescente a linha Sitemap: no robots.txt.
+4. Troque o que é provisório: logo, contatos, cardápio, músicas e o vilão do gibi.
+5. Privacidade: o site não coleta dados. Se um dia houver formulário, pedido ou análise de visitas, atualize a política (botão Privacidade) e ouça um advogado, principalmente por causa de menores de idade. As fontes vêm do Google Fonts, que recebe o IP de quem abre o site; para evitar isso, hospede as fontes no seu próprio servidor.
+6. Use só músicas e anúncios que você tenha direito de usar.
+
+NÃO FOI CRIADO (e por quê)
+- Página de agradecimento: não existe formulário, pedido nem envio. Só faz sentido quando houver um.
+- Botão fixo no celular: ainda não há um canal de pedido (WhatsApp, iFood etc.) para ele apontar.
